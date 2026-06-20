@@ -119,5 +119,6 @@ GET /dashboard
 ---
 ## Contact
 **Anderson Luiz de Almeida** — Backend Developer | .NET · Clean Architecture · Docker
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anderson-luiz-almeida)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AndersonLuizdeAlmeid)
